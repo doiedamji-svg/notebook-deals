@@ -1,0 +1,88 @@
+{
+  "updated_at": "2026-12-06T17:38:49Z",
+  "recommended": [],
+  "new": [],
+  "return": [
+    {
+      "product_id": "7812327205",
+      "product_name": "델 2022 에일리언웨어 X17 R2 코어i7 인텔 12세대 지포스 RTX 3080 Ti, Lunar Light, 1TB, 32GB, WIN11 Pro, DAWX17R2-WP06KR",
+      "current_price": 3051390,
+      "original_price": 4976900,
+      "drop_pct": 38.7,
+      "affiliate_url": "https://link.coupang.com/a/jfVmxTMFUG",
+      "site_category": "return",
+      "status": "active",
+      "is_recommended": false,
+      "registered_at": "2026-12-04T06:32:12Z",
+      "updated_at": "2026-12-06T17:38:49Z"
+    },
+    {
+      "product_id": "8143002617",
+      "product_name": "LG전자 2in1 PC 14 셀러론, 화이트, 64GB, 4GB, WIN11 Pro, 14T30S-E710ML",
+      "current_price": 270680,
+      "original_price": 1539000,
+      "drop_pct": 82.4,
+      "affiliate_url": "https://link.coupang.com/a/jcBxzW0ziS",
+      "site_category": "return",
+      "status": "active",
+      "is_recommended": false,
+      "registered_at": "2026-12-04T07:02:15Z",
+      "updated_at": "2026-12-06T17:38:49Z"
+    },
+    {
+      "product_id": "9342233245",
+      "product_name": "에이수스 2026 TUF 게이밍 A16 라이젠7 라이젠 100 시리즈 지포스 RTX 4050, 메카 그레이, FA607NUQ-RL010, 512GB, 16GB, Free DOS(윈도우 미설치)",
+      "current_price": 1334400,
+      "original_price": 2219000,
+      "drop_pct": 39.9,
+      "affiliate_url": "https://link.coupang.com/a/jdoQzsHvYy",
+      "site_category": "return",
+      "status": "active",
+      "is_recommended": false,
+      "registered_at": "2026-12-04T18:32:16Z",
+      "updated_at": "2026-12-06T17:38:49Z"
+    },
+    {
+      "product_id": "8847735582",
+      "product_name": "HP 2025 엘리트북 Ultra G1i 14 코어Ultra5, 애트모스피어 블루, 2TB, 32GB, WIN11 Pro, G1i-BQ1R7AT",
+      "current_price": 1787960,
+      "original_price": 3549500,
+      "drop_pct": 49.6,
+      "affiliate_url": "https://link.coupang.com/a/jfVmpmGnsq",
+      "site_category": "return",
+      "status": "active",
+      "is_recommended": false,
+      "registered_at": "2026-12-06T07:02:27Z",
+      "updated_at": "2026-12-06T17:38:49Z"
+    }
+  ],
+  "failed_partner": [],
+  "stale_price": [
+    {
+      "product_id": "7922827060",
+      "product_name": "HP 2024 오멘 14 SLIM 코어Ultra7 인텔 14세대 지포스 RTX 4060, Ceramic White, 512GB, 16GB, WIN11 Home, 14-fb0101TX",
+      "current_price": 1930260,
+      "original_price": 2390000,
+      "drop_pct": 19.2,
+      "affiliate_url": "https://link.coupang.com/a/jaz4uy8nYq",
+      "site_category": "return",
+      "status": "price_changed",
+      "is_recommended": false,
+      "registered_at": "2026-12-03T01:46:34Z",
+      "updated_at": "2026-12-06T17:38:49Z"
+    },
+    {
+      "product_id": "8952604203",
+      "product_name": "LG전자 2023 울트라 PC 15 코어i5 인텔 13세대 지포스 MX550, 화이트, 256GB, 16GB, WIN11 Home, 15U50R-SA5CK",
+      "current_price": 959920,
+      "original_price": 1390000,
+      "drop_pct": 30.9,
+      "affiliate_url": "https://link.coupang.com/a/jcxfNKi4bc",
+      "site_category": "return",
+      "status": "price_changed",
+      "is_recommended": false,
+      "registered_at": "2026-12-04T06:02:16Z",
+      "updated_at": "2026-12-06T17:38:49Z"
+    }
+  ]
+}
