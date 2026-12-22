@@ -1,0 +1,22 @@
+{
+  "updated_at": "2026-12-22T07:55:24Z",
+  "recommended": [],
+  "new": [],
+  "return": [
+    {
+      "product_id": "8052075746",
+      "product_name": "LG전자 2024 그램 16 코어 Ultra5, 스노우화이트, 256GB, 16GB, WIN11 Home, 16Z90S-GA5CK",
+      "current_price": 1305500,
+      "original_price": 2440000,
+      "drop_pct": 46.5,
+      "affiliate_url": "https://link.coupang.com/a/jCPE4SlSh2",
+      "site_category": "return",
+      "status": "active",
+      "is_recommended": false,
+      "registered_at": "2026-12-20T02:17:38Z",
+      "updated_at": "2026-12-22T07:55:24Z"
+    }
+  ],
+  "failed_partner": [],
+  "stale_price": []
+}
